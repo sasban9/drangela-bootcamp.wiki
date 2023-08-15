@@ -7,8 +7,8 @@ Welcome to the drangela-bootcamp wiki!
 `git status`
 `git log`
 
--  Lecture 217
+- Lecture 217
 
--Lectur 218
+- Lecture 218
 
 - Lecture 219
