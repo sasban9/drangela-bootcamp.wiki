@@ -6,3 +6,9 @@ Welcome to the drangela-bootcamp wiki!
 `git init`
 `git status`
 `git log`
+
+-  Lecture 217
+
+-Lectur 218
+
+- Lecture 219
